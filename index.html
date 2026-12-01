@@ -30,7 +30,7 @@
             --glow-rgb: 251, 191, 36;
         }
 
-        * {
+        *, *::before, *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -632,7 +632,7 @@
         <div class="top-profile-card">
             <div class="profile-ring-wrap">
                 <div class="profile-pic-box">
-                    <img src="file:///C:/Users/WIN%2010/Downloads/WhatsApp%20Image%202026-12-01%20at%207.56.15%20PM.jpeg" alt="Sadman Profile Photo">
+                    <img src="profile.jpeg" alt="Sadman Profile Photo">
                 </div>
             </div>
             <div class="profile-details">
@@ -712,37 +712,37 @@
             njr: {
                 title: "NJR 10 Collection",
                 images: [
-                    "file:///C:/Users/WIN%2010/Downloads/images%20(2).jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/images.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/Neymar_-_FC_Barcelona_-_2015.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/Neymar_PSG.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/images%20(1).jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/HYYhufVWkAAnygQ.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/f6eb20d3d1552287b45e58fb547af438.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/08ebf632a77c4f1b8c4d762448968999.jpg",
-                    "file:///C:/Users/WIN%2010/Downloads/0fbeac0b1525ffd016257f7813a5d4c6.jpg"
+                    "njr1.jpg",
+                    "njr2.jpg",
+                    "njr3.jpg",
+                    "njr4.jpg",
+                    "njr5.jpg",
+                    "njr6.jpg",
+                    "njr7.jpg",
+                    "njr8.jpg",
+                    "njr9.jpg"
                 ]
             },
             sadman: {
                 title: "Sadman Collection",
                 password: "1234",
                 images: [
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(66).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(67).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(68).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(71).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(72).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(73).png"
+                    "sadman1.png",
+                    "sadman2.png",
+                    "sadman3.png",
+                    "sadman4.png",
+                    "sadman5.png",
+                    "sadman6.png"
                 ]
             },
             her: {
                 title: "Her Collection",
                 password: "sadman17",
                 images: [
-                    "file:///C:/Users/WIN%2010/Downloads/WhatsApp%20Image%202026-12-01%20at%207.57.16%20PM.jpeg",
-                    "file:///C:/Users/WIN%2010/Downloads/WhatsApp%20Image%202026-12-01%20at%207.56.16%20PM.jpeg",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(70).png",
-                    "file:///C:/Users/WIN%2010/Pictures/Screenshots/Screenshot%20(69).png"
+                    "her1.jpeg",
+                    "her2.jpeg",
+                    "her3.png",
+                    "her4.png"
                 ]
             }
         };
@@ -838,7 +838,7 @@
 
                 const note = document.createElement("div");
                 note.className = "missing-note";
-                note.innerHTML = `<strong>Image not found</strong><span>Check file path in Windows</span>`;
+                note.innerHTML = `<strong>Image not found</strong><span>Check file name in GitHub</span>`;
 
                 card.appendChild(img);
                 card.appendChild(note);
